@@ -1,0 +1,13 @@
+/.idea/
+/.gradle/
+/build/
+/out/
+*.iml
+*.class
+*.jar
+*.zip
+*.log
+.env*
+*.key
+*.pem
+.DS_Store

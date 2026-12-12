@@ -1,0 +1,31 @@
+<idea-plugin>
+  <id>com.neko233.wang</id>
+  <name>Wang</name>
+  <vendor url="https://wang.neko233.com">neko233-com</vendor>
+  <version>@VERSION@</version>
+  <idea-version since-build="262"/>
+  <description>Wang for Rider and IntelliJ IDEA. Syntax highlighting, format, navigate to definition, find references and rename local bindings in the current file using the Wang CLI.</description>
+  <depends>com.intellij.modules.platform</depends>
+  <depends>org.jetbrains.plugins.textmate</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <textmate.bundleProvider implementation="com.neko233.wang.WangBundle"/>
+  </extensions>
+  <actions>
+    <action id="Wang.Definition" class="com.neko233.wang.FormatAction$Definition" text="Wang: Go to Definition">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+      <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+    </action>
+    <action id="Wang.Usages" class="com.neko233.wang.FormatAction$Usages" text="Wang: Find Usages in File">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+      <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+    </action>
+    <action id="Wang.Rename" class="com.neko233.wang.FormatAction$Rename" text="Wang: Rename Local">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+      <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+    </action>
+    <action id="Wang.Format" class="com.neko233.wang.FormatAction" text="Format Wang File">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+      <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+    </action>
+  </actions>
+</idea-plugin>
